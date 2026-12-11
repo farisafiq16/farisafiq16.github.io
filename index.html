@@ -1,186 +1,547 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name | SCST1133 E-Portfolio</title>
-  <meta name="description" content="SCST1133 Data Engineering Ecosystem E-Portfolio.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Matching Fonts: Unbounded + DM Sans -->
+  <title>Faris Afiq | Data Engineering Portfolio</title>
+  <meta name="description" content="Personal portfolio of a Computer Science student specialising in Data Engineering at Universiti Teknologi Malaysia.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- Top bar -->
-  <header class="top">
-    <div class="wrap">
-      <a class="logo" href="#top">YOURNAME<span>.</span></a>
-      <nav aria-label="Sections">
-        <a href="#about">Profile</a>
-        <a href="#work">Work</a>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+
+      <a href="#home" class="logo">
+        FA<span>.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
         <a href="#reflection">Reflection</a>
-        <a href="#contact">Contact</a>
       </nav>
+
+      <a href="#contact" class="nav-contact">
+        Get in touch <span>↗</span>
+      </a>
+
     </div>
   </header>
 
-  <main class="wrap" id="top">
 
-    <!-- Split Hero -->
-    <div class="hero">
-      <div>
-        <div class="eyebrow"><i></i>SCST1133 • Data Engineering Ecosystem</div>
-        <h1>First <span class="grad">Last Name</span></h1>
-        <p class="lede">Data Engineering Student building human-centered systems and scalable data workflows.</p>
-        <ul class="chips">
-          <li>Data Engineering</li>
-          <li>Design Thinking</li>
-          <li>Figma Prototyping</li>
-        </ul>
-        <div class="actions">
-          <a class="btn solid" href="#work">Explore my work</a>
-          <a class="btn" href="#reflection">Course reflection</a>
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero container" id="home">
+
+      <div class="hero-content">
+
+        <div class="availability">
+          <span class="status-dot"></span>
+          COMPUTER SCIENCE STUDENT
+        </div>
+
+        <p class="hero-greeting">Hello, I'm</p>
+
+        <h1>
+          Faris Afiq<span class="blue-dot">.</span>
+        </h1>
+
+        <h2>
+          Exploring the world of
+          <span>Data Engineering.</span>
+        </h2>
+
+        <p class="hero-description">
+          I'm a Computer Science student at Universiti Teknologi Malaysia,
+          interested in data, technology and building solutions that
+          make a meaningful difference.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            Explore my work <span>↗</span>
+          </a>
+
+          <a href="#about" class="btn btn-secondary">
+            More about me
+          </a>
+        </div>
+
+        <div class="hero-location">
+          <span>⌖</span> Johor, Malaysia
+          <span class="location-divider">|</span>
+          Universiti Teknologi Malaysia
+        </div>
+
+      </div>
+
+      <div class="hero-image">
+        <div class="image-frame">
+          <img
+            src="images/profile.jpg"
+            alt="Faris Afiq's profile photograph"
+          >
+        </div>
+
+        <div class="image-caption">
+          <span class="caption-line"></span>
+          <p>Learning. Building. Growing.</p>
         </div>
       </div>
 
-      <!-- Optional Portrait Photo (or replace src with an avatar/graphic) -->
-      <figure class="photo">
-        <img src="images/profile.png" alt="Photo of Your Name" width="800" height="1000">
-      </figure>
+    </section>
+
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-label">01 / ABOUT ME</p>
+          <h2>A little about myself.</h2>
+          <p class="section-subtitle">
+            My background, interests and journey into technology.
+          </p>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-description">
+            <h3>
+              Turning curiosity into
+              <span>meaningful solutions.</span>
+            </h3>
+
+            <p>
+              I am currently pursuing a Bachelor of Computer Science
+              (Data Engineering) at Universiti Teknologi Malaysia (UTM).
+              My interest in technology comes from the opportunity to
+              understand complex problems and develop practical solutions.
+            </p>
+
+            <p>
+              I am particularly interested in data engineering, data
+              analytics and emerging technologies. I enjoy exploring
+              how data can be collected, processed and transformed into
+              useful insights that support better decision-making.
+            </p>
+
+            <p>
+              Beyond academics, I value collaboration, continuous learning
+              and the opportunity to develop both my technical and
+              interpersonal skills.
+            </p>
+          </div>
+
+
+          <div class="about-details">
+
+            <div class="detail-card">
+              <span class="detail-number">01</span>
+              <div>
+                <h4>Education</h4>
+                <p>Bachelor of Computer Science (Data Engineering)</p>
+                <small>Universiti Teknologi Malaysia</small>
+              </div>
+            </div>
+
+            <div class="detail-card">
+              <span class="detail-number">02</span>
+              <div>
+                <h4>Areas of Interest</h4>
+                <p>Data Engineering, Analytics & Technology</p>
+              </div>
+            </div>
+
+            <div class="detail-card">
+              <span class="detail-number">03</span>
+              <div>
+                <h4>Currently Learning</h4>
+                <p>Data Ecosystems, Programming & System Design</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Skills -->
+        <div class="skills-area">
+
+          <p class="section-label">MY TOOLKIT</p>
+          <h3>Skills & Technologies</h3>
+
+          <div class="skills-list">
+            <span>C++</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Python <small>Learning</small></span>
+            <span>Figma</span>
+            <span>GitHub</span>
+            <span>ESP32</span>
+            <span>Problem Solving</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-label">02 / SELECTED WORK</p>
+          <h2>Things I've worked on.</h2>
+          <p class="section-subtitle">
+            A collection of academic projects, experiments and
+            learning experiences.
+          </p>
+        </div>
+
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card">
+
+            <a class="project-image" href="images/spotify-project.png"
+               target="_blank" rel="noopener">
+              <img
+                src="images/spotify-project.png"
+                alt="Spotify data lifecycle project screenshot"
+                loading="lazy"
+              >
+              <span class="project-number">01</span>
+            </a>
+
+            <div class="project-content">
+
+              <p class="project-category">DATA ENGINEERING</p>
+
+              <h3>Spotify Data Lifecycle Case Study</h3>
+
+              <p>
+                Exploring how Spotify collects, stores, transforms
+                and delivers data to power personalised music
+                recommendations and autoplay suggestions.
+              </p>
+
+              <div class="project-tags">
+                <span>Data Lifecycle</span>
+                <span>Data Processing</span>
+                <span>Analytics</span>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- Project 2 -->
+          <article class="project-card">
+
+            <a class="project-image" href="images/figma-project.png"
+               target="_blank" rel="noopener">
+              <img
+                src="images/figma-project.png"
+                alt="Figma interface prototype"
+                loading="lazy"
+              >
+              <span class="project-number">02</span>
+            </a>
+
+            <div class="project-content">
+
+              <p class="project-category">UI/UX DESIGN</p>
+
+              <h3>Interactive Figma Prototype</h3>
+
+              <p>
+                A user-centred interface design developed through
+                design thinking, wireframing and prototyping.
+                This project explores how design can improve
+                the user experience.
+              </p>
+
+              <div class="project-tags">
+                <span>Figma</span>
+                <span>Wireframing</span>
+                <span>Design Thinking</span>
+              </div>
+
+            </div>
+          </article>
+
+
+          <!-- Project 3 -->
+          <article class="project-card">
+
+            <a class="project-image" href="images/smart-lock.jpg"
+               target="_blank" rel="noopener">
+              <img
+                src="images/smart-lock.jpg"
+                alt="ESP32 smart door lock prototype"
+                loading="lazy"
+              >
+              <span class="project-number">03</span>
+            </a>
+
+            <div class="project-content">
+
+              <p class="project-category">INTERNET OF THINGS</p>
+
+              <h3>ESP32 Smart Door Lock</h3>
+
+              <p>
+                An IoT-based security system integrating fingerprint
+                authentication, keypad access, an LCD display and
+                remote notifications.
+              </p>
+
+              <div class="project-tags">
+                <span>ESP32</span>
+                <span>C++</span>
+                <span>IoT</span>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Experience Section -->
+    <section class="section experience-section" id="experience">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-label">03 / EXPERIENCE</p>
+          <h2>Learning beyond the classroom.</h2>
+          <p class="section-subtitle">
+            Experiences that contribute to my personal and
+            professional development.
+          </p>
+        </div>
+
+
+        <div class="experience-list">
+
+          <article class="experience-item">
+
+            <div class="experience-date">
+              2026
+            </div>
+
+            <div class="experience-info">
+              <p class="experience-type">ACADEMIC</p>
+              <h3>Data Engineering Ecosystem</h3>
+              <p>
+                Exploring the modern data engineering ecosystem,
+                design thinking, industry practices and the role
+                of data in solving real-world problems.
+              </p>
+            </div>
+
+            <span class="experience-arrow">↗</span>
+
+          </article>
+
+
+          <article class="experience-item">
+
+            <div class="experience-date">
+              2026
+            </div>
+
+            <div class="experience-info">
+              <p class="experience-type">INDUSTRY EXPOSURE</p>
+              <h3>Industry Talks & Workshops</h3>
+              <p>
+                Gaining insights from industry professionals about
+                emerging technologies, career opportunities and
+                the evolving technology landscape.
+              </p>
+            </div>
+
+            <span class="experience-arrow">↗</span>
+
+          </article>
+
+
+          <article class="experience-item">
+
+            <div class="experience-date">
+              Previous
+            </div>
+
+            <div class="experience-info">
+              <p class="experience-type">LEADERSHIP & TEAMWORK</p>
+              <h3>Student Leadership & Competitions</h3>
+              <p>
+                Developing leadership, teamwork and problem-solving
+                skills through student activities, robotics
+                competitions and collaborative projects.
+              </p>
+            </div>
+
+            <span class="experience-arrow">↗</span>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Reflection Section -->
+    <section class="section reflection-section" id="reflection">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-label">04 / COURSE REFLECTION</p>
+          <h2>Lessons that shape my journey.</h2>
+          <p class="section-subtitle">
+            Reflecting on my learning experience in SCST1133.
+          </p>
+        </div>
+
+
+        <div class="reflection-grid">
+
+          <article class="reflection-card">
+            <span class="reflection-icon">01</span>
+
+            <h3>What I've Learned</h3>
+
+            <p>
+              SCST1133 has helped me develop a better understanding
+              of the data engineering ecosystem and how different
+              technologies work together to support data-driven
+              applications. I also gained a greater appreciation
+              for design thinking, collaboration and understanding
+              user needs before developing solutions.
+            </p>
+          </article>
+
+
+          <article class="reflection-card">
+            <span class="reflection-icon">02</span>
+
+            <h3>What I Can Improve</h3>
+
+            <p>
+              Moving forward, I want to strengthen my technical
+              knowledge, explore more practical data engineering
+              tools and improve my ability to communicate ideas.
+              I also aim to gain more hands-on experience through
+              projects and continuous learning.
+            </p>
+          </article>
+
+
+          <article class="reflection-card">
+            <span class="reflection-icon">03</span>
+
+            <h3>Looking Ahead</h3>
+
+            <p>
+              My goal is to become a well-rounded data engineering
+              professional who can turn complex data into useful
+              solutions. I hope to continue developing my skills
+              and contribute to meaningful technology projects
+              in the future.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+
+      <div class="container contact-container">
+
+        <div>
+          <p class="section-label">05 / GET IN TOUCH</p>
+
+          <h2>
+            Let's connect and
+            <span>create something meaningful.</span>
+          </h2>
+
+          <p class="contact-description">
+            I'm always open to connecting with fellow students,
+            exploring new ideas and collaborating on interesting
+            technology projects.
+          </p>
+        </div>
+
+        <div class="contact-links">
+
+          <a href="mailto:YOUR_EMAIL@example.com">
+            Email me <span>↗</span>
+          </a>
+
+          <a href="https://github.com/YOUR_USERNAME"
+             target="_blank" rel="noopener">
+            GitHub <span>↗</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/YOUR_USERNAME/"
+             target="_blank" rel="noopener">
+            LinkedIn <span>↗</span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+
+    <div class="container footer-container">
+
+      <a href="#home" class="logo">FA<span>.</span></a>
+
+      <p>Designed & built with curiosity.</p>
+
+      <p>© 2026 Faris Afiq</p>
+
     </div>
 
-    <!-- Section 1: Professional Profile & Background -->
-    <section id="about">
-      <p class="label">Professional Profile</p>
-      <h2 class="title">Who I am &amp; what I do</h2>
-      <div class="grid two-col">
-        <div class="panel">
-          <h3>Introduction</h3>
-          <p class="panel-text">
-            Write a short, engaging professional introduction here. Share your background in Data Engineering, your approach to solving problems with Design Thinking, and what excites you most about the modern data ecosystem.
-          </p>
-          <ul class="tags" style="margin-top: 1.25rem;">
-            <li>HTML &amp; CSS</li>
-            <li>UI/UX Research</li>
-            <li>System Design</li>
-          </ul>
-        </div>
+  </footer>
 
-        <div class="panel">
-          <h3>Academic Journey</h3>
-          <ol class="tl">
-            <li>
-              <time>2026 – Current</time>
-              <b>Bachelor of Computer Science (Data Engineering)</b>
-              <span>Universiti Teknologi Malaysia (UTM)</span>
-            </li>
-            <li>
-              <time>Course Focus</time>
-              <b>SCST1133 Data Engineering Ecosystem</b>
-              <span>Design Thinking, Prototyping &amp; Industry Insights</span>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 2: Selected Work -->
-    <section id="work">
-      <p class="label">Selected Work</p>
-      <h2 class="title">Course artifacts &amp; prototypes</h2>
-      <div class="grid">
-        
-        <!-- Required Figma Artifact -->
-        <article class="card">
-          <a class="thumb-link" href="images/project-screenshot.png" target="_blank" rel="noopener">
-            <img src="images/project-screenshot.png" alt="Screenshot of my Figma prototype" loading="lazy">
-          </a>
-          <div class="body">
-            <p class="kind">Design Thinking &amp; Figma</p>
-            <h3>Interactive UI/UX Prototype</h3>
-            <p>Explain the artifact and your contribution: what user problem you solved, how you applied Design Thinking stages, and your specific role in building the Figma wireframes.</p>
-            <ul class="tags">
-              <li>Figma</li>
-              <li>Design Thinking</li>
-              <li>Wireframing</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Extra Card 2 (Ready for future SCST1133 tasks/talks) -->
-        <article class="card">
-          <div class="thumb">[Add screenshot or poster]</div>
-          <div class="body">
-            <p class="kind">Industry Talk / Seminar</p>
-            <h3>Data Engineering Ecosystem Insights</h3>
-            <p>Summarize key takeaways from guest lectures or workshops attended during SCST1133 and how they connect to industry demands.</p>
-            <ul class="tags">
-              <li>Industry Talk</li>
-              <li>Data Ecosystem</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Extra Card 3 (Ready for future projects) -->
-        <article class="card">
-          <div class="thumb">[Add screenshot]</div>
-          <div class="body">
-            <p class="kind">Lab / Mini Project</p>
-            <h3>Next Course Deliverable</h3>
-            <p>Use this slot for your next SCST1133 assignment, data pipeline diagram, or case study presentation.</p>
-            <ul class="tags">
-              <li>Data Modeling</li>
-              <li>Analytics</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- Section 3: Course Reflection -->
-    <section id="reflection">
-      <p class="label">Course Reflection</p>
-      <h2 class="title">What I learned &amp; next steps</h2>
-      <div class="grid two-col">
-        <div class="panel">
-          <h3>Key Takeaways</h3>
-          <p class="panel-text">
-            Explain what you learned in SCST1133—for example, how Design Thinking and Figma prototyping help engineers empathize with end-users before writing a single line of pipeline code.
-          </p>
-        </div>
-        <div class="panel">
-          <h3>What I Would Improve</h3>
-          <p class="panel-text">
-            Explain what you would refine in future iterations—such as gathering broader user feedback earlier, improving interface accessibility, or exploring cloud data tools deeper.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact CTA -->
-    <section id="contact">
-      <div class="cta">
-        <p class="label">Connect</p>
-        <h2>Let's build something great.</h2>
-        <p>Open to study groups, data projects, and collaborations.</p>
-        <a class="mail" href="mailto:youremail@example.com">youremail@example.com</a>
-        <div class="links">
-          <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      <span>© 2026 Your Name</span>
-      <span>SCST1133 • Johor, Malaysia</span>
-    </footer>
-  </main>
 
 </body>
 </html>
