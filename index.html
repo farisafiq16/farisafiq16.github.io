@@ -3,42 +3,170 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
+  <title>Your Name | SCST1133 E-Portfolio</title>
+  <!-- Google Fonts for a clean tech/data aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Sticky Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">&lt;YourName /&gt;</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Selected Work</a>
+        <a href="#reflection">Reflection</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Header -->
+  <header class="hero">
+    <div class="container">
+      <span class="badge">SCST1133 • Data Engineering Ecosystem</span>
+      <h1>Hi, I'm <span class="highlight">Your Name</span></h1>
+      <p class="subtitle">Data Engineering Student &bull; UI/UX Explorer &bull; Problem Solver</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">Explore My Work</a>
+        <a href="https://github.com/yourusername" target="_blank" class="btn btn-secondary">GitHub Profile ↗</a>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
+  <main class="container">
+    <!-- About Section -->
+    <section id="about" class="card reveal">
+      <div class="section-header">
+        <span class="mono-tag">01. // PROFILE</span>
+        <h2>Professional Profile</h2>
+      </div>
+      <p>
+        Write a short, punchy introduction here. Highlight your passion for turning raw data into meaningful systems, your experience with human-centered design, and what drives your interest in the Data Engineering Ecosystem.
+      </p>
+      <div class="skills-list">
+        <span class="skill-pill">Data Engineering</span>
+        <span class="skill-pill">Design Thinking</span>
+        <span class="skill-pill">Figma Prototyping</span>
+        <span class="skill-pill">HTML / CSS</span>
+        <span class="skill-pill">System Architecture</span>
+      </div>
     </section>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
+    <!-- Selected Work Section -->
+    <section id="work" class="reveal">
+      <div class="section-header">
+        <span class="mono-tag">02. // ARTIFACTS</span>
+        <h2>Selected Work</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project Card 1 -->
+        <article class="project-card">
+          <div class="image-wrapper" onclick="openModal(this)">
+            <img src="images/project-screenshot.png" alt="Screenshot of my Figma prototype">
+            <div class="image-overlay">🔍 Click to Enlarge</div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span>Figma</span>
+              <span>Design Thinking</span>
+              <span>UI/UX</span>
+            </div>
+            <h3>Design Thinking and Figma</h3>
+            <p>
+              Explain the artifact and your contribution here. Describe the user problem you identified, how you iterated through wireframes, and how your prototype solves the challenge.
+            </p>
+            <div class="project-links">
+              <!-- Replace # with your actual Figma share link -->
+              <a href="#" target="_blank" class="text-link">View Interactive Figma Prototype →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Placeholder for Future SCST1133 Projects (Easy to copy/paste later) -->
+        <article class="project-card">
+          <div class="project-content">
+            <div class="project-tags">
+              <span>Data Pipeline</span>
+              <span>Coming Soon</span>
+            </div>
+            <h3>Next Course Artifact</h3>
+            <p>
+              As you complete more labs or assignments in SCST1133, duplicate this card to showcase SQL schemas, ETL workflows, or data visualizations.
+            </p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
+    <!-- Reflection Section -->
+    <section id="reflection" class="card reflection-card reveal">
+      <div class="section-header">
+        <span class="mono-tag">03. // INSIGHTS</span>
+        <h2>Course Reflection</h2>
+      </div>
+      <div class="reflection-grid">
+        <div class="reflection-box">
+          <h4>💡 Key Takeaways</h4>
+          <p>Explain what you learned—for example, how Design Thinking bridges the gap between backend data engineering and actual end-user needs.</p>
+        </div>
+        <div class="reflection-box">
+          <h4>🚀 Future Improvements</h4>
+          <p>Explain what you would improve next time, such as conducting wider user testing or integrating live data feeds into your prototypes.</p>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer><p>© 2026 Your Name</p></footer>
+  <!-- Image Lightbox Modal -->
+  <div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close-btn">&times;</span>
+    <img class="modal-content" id="modalImg" alt="Enlarged Project Screenshot">
+  </div>
+
+  <footer>
+    <p>© 2026 Your Name &bull; Built for SCST1133</p>
+  </footer>
+
+  <!-- Interactive Features Script -->
+  <script>
+    // 1. Scroll Progress Bar
+    window.addEventListener('scroll', () => {
+      const winScroll = document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      document.getElementById('scroll-progress').style.width = scrolled + '%';
+    });
+
+    // 2. Scroll Reveal Animation
+    const reveals = document.querySelectorAll('.reveal');
+    const revealOnScroll = () => {
+      reveals.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < window.innerHeight - 80) {
+          el.classList.add('active');
+        }
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll(); // Trigger on load
+
+    // 3. Lightbox Modal for Figma Screenshot
+    function openModal(element) {
+      const imgSrc = element.querySelector('img').src;
+      document.getElementById('modalImg').src = imgSrc;
+      document.getElementById('imageModal').style.display = 'flex';
+    }
+    function closeModal() {
+      document.getElementById('imageModal').style.display = 'none';
+    }
+  </script>
 </body>
 </html>
